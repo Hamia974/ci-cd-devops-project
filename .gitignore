@@ -1,0 +1,7 @@
+.vercel/
+node_modules/
+results.jtl
+jmeter-report/
+apache-jmeter-*/
+*.log
+__pycache__/
